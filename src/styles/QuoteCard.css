@@ -1,0 +1,66 @@
+.quote-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.quote-content {
+  margin-bottom: 30px;
+}
+
+.quote-text {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-style: italic;
+  text-align: center;
+}
+
+.quote-author {
+  font-size: 1.1rem;
+  text-align: right;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.new-quote-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.new-quote-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.new-quote-btn:active {
+  transform: translateY(0);
+}
+
+/* Animation classes */
+.quote-container {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
